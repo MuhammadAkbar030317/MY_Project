@@ -1,0 +1,27 @@
+2025-11-16 21:33:12,319-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\hyperparametr.log
+2025-11-16 21:34:41,499-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\hyperparametr.log
+2025-11-16 21:35:56,185-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\hyperparametr.log
+2025-11-16 21:36:45,432-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\hyperparametr.log
+2025-11-16 21:37:09,365-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\hyperparametr.log
+2025-11-16 21:39:23,561-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\hyperparametr.log
+2025-11-16 21:39:24,684-INFO-Class initilazed
+2025-11-16 21:39:24,687-INFO-Data X va Y ga ajratildi
+2025-11-16 21:39:25,094-INFO-RandomForest train va predict qilindi
+2025-11-16 21:39:25,104-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 21:39:25,113-INFO-Transmission accuracy: 0.32555555555555554
+2025-11-16 21:39:25,122-INFO-Data X va Y ga ajratildi
+2025-11-16 21:39:25,221-INFO- train va predict qilindi
+2025-11-16 21:39:25,229-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 21:39:25,236-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 21:39:25,238-INFO-Data X va Y ga ajratildi
+2025-11-16 21:39:26,518-INFO- train va predict qilindi
+2025-11-16 21:39:26,526-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 21:39:26,533-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 21:39:26,536-INFO-Data X va Y ga ajratildi
+2025-11-16 21:39:26,598-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 21:39:26,606-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 21:39:26,618-INFO-Transmission accuracy: 0.3088888888888889
+2025-11-16 21:39:26,621-INFO-Data X va Y ga ajratildi
+2025-11-16 21:39:27,521-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 21:39:27,529-INFO-Fuel_Type accuracy: 0.2688888888888889
+2025-11-16 21:39:27,536-INFO-Transmission accuracy: 0.31555555555555553

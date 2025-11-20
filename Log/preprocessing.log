@@ -1,0 +1,126 @@
+2025-11-13 12:11:10,869-INFO-Dataset chaqirilidi
+2025-11-13 12:12:58,743-INFO-Yangi yosh degan ustun yaratildi
+2025-11-13 12:15:20,769-INFO-Yana yangi ustun yaratildi
+2025-11-13 12:17:52,932-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:20:26,401-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:20:44,050-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:22:13,547-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:22:59,418-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:23:32,626-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:24:49,617-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:25:23,135-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:26:36,594-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:28:05,357-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:30:31,482-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:31:05,548-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:31:08,272-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 12:34:03,307-INFO-Kerakli kutubxonalar chaqirildi.
+2025-11-13 12:58:35,929-INFO-Initialized
+2025-11-13 12:58:35,939-INFO-Brand ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:58:35,942-INFO-Model ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:58:35,943-INFO-Fuel_Type ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:58:35,949-INFO-Transmission ustuni one-hot encoding qilindi.
+2025-11-13 12:58:35,950-INFO-Condition ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:58:35,951-ERROR-Scaling jarayonida xatolik yuz berdi
+2025-11-13 12:59:33,547-INFO-Initialized
+2025-11-13 12:59:33,558-INFO-Brand ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:59:33,563-INFO-Model ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:59:33,566-INFO-Fuel_Type ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:59:33,572-INFO-Transmission ustuni one-hot encoding qilindi.
+2025-11-13 12:59:33,573-INFO-Condition ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 12:59:33,574-ERROR-Scaling jarayonida xatolik yuz berdi
+2025-11-13 13:02:22,595-INFO-Tayyor ma'lumot olindi.
+2025-11-13 13:05:06,821-INFO-Initialized
+2025-11-13 13:05:06,841-INFO-MinMax orqali scaling qilindi
+2025-11-13 13:05:08,945-INFO-Tayyor ma'lumot olindi.
+2025-11-13 13:06:43,655-INFO-Initialized
+2025-11-13 13:06:43,669-INFO-MinMax orqali scaling qilindi
+2025-11-13 13:06:47,439-INFO-Tayyor ma'lumot olindi.
+2025-11-13 13:07:08,074-INFO-Dataset chaqirilidi
+2025-11-13 13:07:08,101-INFO-Yangi yosh degan ustun yaratildi
+2025-11-13 13:07:08,152-INFO-Yana yangi ustun yaratildi
+2025-11-13 13:07:08,284-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-13 13:07:08,404-INFO-Kerakli kutubxonalar chaqirildi.
+2025-11-13 13:07:08,426-INFO-Initialized
+2025-11-13 13:07:08,430-INFO-Brand ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 13:07:08,433-INFO-Model ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 13:07:08,434-INFO-Fuel_Type ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 13:07:08,436-INFO-Transmission ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 13:07:08,438-INFO-Condition ustuni LabelEncoder bilan encoding qilindi.
+2025-11-13 13:07:08,442-INFO-MinMax orqali scaling qilindi
+2025-11-13 13:07:08,452-INFO-Tayyor ma'lumot olindi.
+2025-11-13 13:15:16,050-INFO-Data saqlandi --> {output_path}
+2025-11-13 22:44:55,836 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-13 22:45:08,996 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-13 22:45:09,110 - INFO - Yangi ustunlar yaratildi
+2025-11-13 22:45:09,112 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-13 22:45:09,126 - INFO - Encoding yakunlandi
+2025-11-13 22:45:09,134 - INFO - Scaling yakunlandi
+2025-11-13 22:45:09,134 - INFO - Data olindi
+2025-11-13 22:45:09,166 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-14 20:25:57,336 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-14 20:25:57,428 - INFO - Yangi ustunlar yaratildi
+2025-11-14 20:25:57,429 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-14 20:25:57,435 - ERROR - Encodingda xatolik: 'DataPreprocessing' object has no attribute 'target'
+2025-11-14 20:25:57,443 - INFO - Scaling yakunlandi
+2025-11-14 20:25:57,444 - INFO - Data olindi
+2025-11-14 20:25:57,463 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-14 20:33:03,413 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-14 20:33:03,494 - INFO - Yangi ustunlar yaratildi
+2025-11-14 20:33:03,496 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-14 20:33:03,502 - INFO - Encoding yakunlandi
+2025-11-14 20:33:03,511 - INFO - Scaling yakunlandi
+2025-11-14 20:33:03,511 - INFO - Data olindi
+2025-11-14 20:33:03,535 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-14 20:34:39,549 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-14 20:34:39,631 - INFO - Yangi ustunlar yaratildi
+2025-11-14 20:34:39,633 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-14 20:34:39,639 - INFO - Encoding yakunlandi
+2025-11-14 20:34:39,643 - INFO - Scaling yakunlandi
+2025-11-14 20:34:39,643 - INFO - Data olindi
+2025-11-14 20:34:39,669 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-15 00:57:56,028-INFO-Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-11-15 00:57:56,029-INFO-NumExpr defaulting to 8 threads.
+2025-11-15 00:57:56,231-INFO-Dataset chaqirilidi
+2025-11-15 00:58:34,987-INFO-Yangi yosh degan ustun yaratildi
+2025-11-15 00:58:39,130-INFO-Yana yangi ustun yaratildi
+2025-11-15 00:58:45,756-INFO-Yangi mashina xolati haqida ustun yaratildi
+2025-11-15 17:48:51,405 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-15 17:48:51,469 - INFO - Yangi ustunlar yaratildi
+2025-11-15 17:48:51,477 - ERROR - Yangi ustun yaratishda xatolik: "['Age'] not found in axis"
+2025-11-15 17:48:51,479 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-15 17:48:51,486 - INFO - Encoding yakunlandi
+2025-11-15 17:48:51,491 - INFO - Scaling yakunlandi
+2025-11-15 17:48:51,491 - INFO - Data olindi
+2025-11-15 17:48:51,511 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-15 17:56:39,095 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-15 17:56:39,154 - INFO - Yangi ustunlar yaratildi
+2025-11-15 17:56:39,163 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-15 17:56:39,169 - INFO - Encoding yakunlandi
+2025-11-15 17:56:39,172 - INFO - Scaling yakunlandi
+2025-11-15 17:56:39,172 - INFO - Data olindi
+2025-11-15 17:56:39,189 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-15 17:57:19,899-INFO-Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-11-15 17:57:19,899-INFO-NumExpr defaulting to 8 threads.
+2025-11-15 17:57:20,104-INFO-Dataset chaqirilidi
+2025-11-15 18:02:05,877 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-15 18:02:05,937 - INFO - Yangi ustunlar yaratildi
+2025-11-15 18:02:05,938 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-15 18:02:05,948 - INFO - Encoding yakunlandi
+2025-11-15 18:02:05,951 - INFO - Scaling yakunlandi
+2025-11-15 18:02:05,951 - INFO - Data olindi
+2025-11-15 18:02:05,972 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-15 18:06:27,300 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-15 18:06:27,364 - INFO - Yangi ustunlar yaratildi
+2025-11-15 18:06:27,366 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-15 18:06:27,371 - INFO - Encoding yakunlandi
+2025-11-15 18:06:27,374 - INFO - Scaling yakunlandi
+2025-11-15 18:06:27,374 - INFO - Data olindi
+2025-11-15 18:06:27,395 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv
+2025-11-15 18:08:41,372 - INFO - Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Raw_data/raw_data.csv
+2025-11-15 18:08:41,436 - INFO - Yangi ustunlar yaratildi
+2025-11-15 18:08:41,437 - INFO - Bo'sh qiymatlar to'ldirildi
+2025-11-15 18:08:41,442 - INFO - Encoding yakunlandi
+2025-11-15 18:08:41,445 - INFO - Scaling yakunlandi
+2025-11-15 18:08:41,446 - INFO - Data olindi
+2025-11-15 18:08:41,466 - INFO - Data saqlandi --> C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data\preprocessed.csv

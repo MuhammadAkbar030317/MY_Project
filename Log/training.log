@@ -1,0 +1,428 @@
+2025-11-14 23:25:16,072-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-14 23:58:13,583-INFO-Class initilazed
+2025-11-14 23:58:13,600-INFO- Data Frame X va Y ga ajratildi
+2025-11-15 00:06:21,777-INFO-Class initilazed
+2025-11-15 00:06:21,781-INFO-DataFrame X va Y ga ajratildi
+2025-11-15 00:06:21,918-INFO-Data train va predict qilindi
+2025-11-15 00:08:01,256-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-15 00:08:13,772-INFO-Class initilazed
+2025-11-15 00:08:13,774-INFO-DataFrame X va Y ga ajratildi
+2025-11-15 00:08:13,838-INFO-Data train va predict qilindi
+2025-11-15 00:13:19,013-INFO-Class initilazed
+2025-11-15 00:13:19,016-INFO-DataFrame X va Y ga ajratildi
+2025-11-15 00:13:19,070-INFO-Data train va predict qilindi
+2025-11-15 00:14:37,146-INFO-Class initilazed
+2025-11-15 00:14:37,149-INFO-DataFrame X va Y ga ajratildi
+2025-11-15 00:14:37,207-INFO-Data train va predict qilindi
+2025-11-15 00:47:07,030-INFO-Class initilazed
+2025-11-15 00:47:07,033-INFO-Data X va Y ga ajratildi
+2025-11-15 00:47:07,800-INFO-RandomForest train va predict qilindi
+2025-11-15 00:52:07,247-INFO-Class initilazed
+2025-11-15 00:52:07,250-INFO-Data X va Y ga ajratildi
+2025-11-15 00:52:08,001-INFO-RandomForest train va predict qilindi
+2025-11-15 00:53:24,200-INFO-Class initilazed
+2025-11-15 00:53:24,202-INFO-Data X va Y ga ajratildi
+2025-11-15 00:53:24,953-INFO-RandomForest train va predict qilindi
+2025-11-15 00:55:39,523-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-15 00:55:46,046-INFO-Class initilazed
+2025-11-15 00:55:46,052-INFO-Data X va Y ga ajratildi
+2025-11-15 00:55:46,828-INFO-RandomForest train va predict qilindi
+2025-11-15 00:56:23,013-INFO-Class initilazed
+2025-11-15 00:56:23,020-INFO-Data X va Y ga ajratildi
+2025-11-15 00:56:23,796-INFO-RandomForest train va predict qilindi
+2025-11-15 00:56:23,797-INFO-Condition accuracy: 1.0
+2025-11-15 00:56:23,798-INFO-Transmission accuracy: 0.33
+2025-11-15 19:03:47,827-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-15 19:03:55,349-INFO-Class initilazed
+2025-11-15 19:03:55,357-INFO-Data X va Y ga ajratildi
+2025-11-15 19:04:55,566-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-15 19:04:55,623-INFO-Class initilazed
+2025-11-15 19:04:55,626-INFO-Data X va Y ga ajratildi
+2025-11-15 20:46:29,614-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-15 20:46:35,463-INFO-Class initilazed
+2025-11-15 20:46:35,472-INFO-Data X va Y ga ajratildi
+2025-11-15 20:46:36,828-INFO-RandomForest train va predict qilindi
+2025-11-15 20:46:36,830-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-15 20:46:36,832-INFO-Transmission accuracy: 0.3333333333333333
+
+
+2025-11-16 19:22:32,880-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-16 19:22:38,016-INFO-Class initilazed
+2025-11-16 19:22:38,033-INFO-Data X va Y ga ajratildi
+2025-11-16 19:22:38,283-INFO-RandomForest train va predict qilindi
+2025-11-16 19:22:38,284-INFO-Fuel_Type accuracy: 0.27
+2025-11-16 19:22:38,285-INFO-Transmission accuracy: 0.345
+2025-11-16 19:30:18,570-INFO-Class initilazed
+2025-11-16 19:30:18,575-INFO-Data X va Y ga ajratildi
+2025-11-16 19:30:19,759-INFO-RandomForest train va predict qilindi
+2025-11-16 19:30:19,761-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-16 19:30:19,762-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:30:19,779-INFO-Data X va Y ga ajratildi
+2025-11-16 19:30:19,889-INFO-RandomForest train va predict qilindi
+2025-11-16 19:30:19,890-INFO-Fuel_Type accuracy: 0.27
+2025-11-16 19:30:19,891-INFO-Transmission accuracy: 0.345
+2025-11-16 19:30:40,035-INFO-Class initilazed
+2025-11-16 19:30:40,043-INFO-Data X va Y ga ajratildi
+2025-11-16 19:30:41,227-INFO-RandomForest train va predict qilindi
+2025-11-16 19:30:41,229-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-16 19:30:41,230-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:30:41,245-INFO-Data X va Y ga ajratildi
+2025-11-16 19:30:41,347-INFO-RandomForest train va predict qilindi
+2025-11-16 19:30:41,347-INFO-Fuel_Type accuracy: 0.27
+2025-11-16 19:30:41,348-INFO-Transmission accuracy: 0.345
+2025-11-16 19:32:36,494-INFO-Class initilazed
+2025-11-16 19:32:36,501-INFO-Data X va Y ga ajratildi
+2025-11-16 19:32:37,646-INFO-RandomForest train va predict qilindi
+2025-11-16 19:32:37,648-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-16 19:32:37,650-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:32:37,666-INFO-Data X va Y ga ajratildi
+2025-11-16 19:36:23,647-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-16 19:36:33,226-INFO-Class initilazed
+2025-11-16 19:36:33,235-INFO-Data X va Y ga ajratildi
+2025-11-16 19:36:34,477-INFO-RandomForest train va predict qilindi
+2025-11-16 19:36:34,479-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-16 19:36:34,481-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:36:34,499-INFO-Data X va Y ga ajratildi
+2025-11-16 19:36:34,621-INFO- train va predict qilindi
+2025-11-16 19:36:34,622-INFO-Fuel_Type accuracy: 0.27
+2025-11-16 19:36:34,623-INFO-Transmission accuracy: 0.345
+2025-11-16 19:36:34,625-INFO-Data X va Y ga ajratildi
+2025-11-16 19:36:42,691-INFO- train va predict qilindi
+2025-11-16 19:36:42,692-INFO-Fuel_Type accuracy: 0.25833333333333336
+2025-11-16 19:36:42,695-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:37:16,334-INFO-Class initilazed
+2025-11-16 19:37:16,342-INFO-Data X va Y ga ajratildi
+2025-11-16 19:37:17,475-INFO-RandomForest train va predict qilindi
+2025-11-16 19:37:17,477-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-16 19:37:17,478-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:37:17,492-INFO-Data X va Y ga ajratildi
+2025-11-16 19:37:17,609-INFO- train va predict qilindi
+2025-11-16 19:37:17,610-INFO-Fuel_Type accuracy: 0.27
+2025-11-16 19:37:17,611-INFO-Transmission accuracy: 0.345
+2025-11-16 19:37:17,614-INFO-Data X va Y ga ajratildi
+2025-11-16 19:37:25,638-INFO- train va predict qilindi
+2025-11-16 19:37:25,639-INFO-Fuel_Type accuracy: 0.25833333333333336
+2025-11-16 19:37:25,641-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:46:48,021-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-16 19:46:48,088-INFO-Class initilazed
+2025-11-16 19:46:48,092-INFO-Data X va Y ga ajratildi
+2025-11-16 19:46:49,365-INFO-RandomForest train va predict qilindi
+2025-11-16 19:46:49,378-INFO-Fuel_Type accuracy: 0.25666666666666665
+2025-11-16 19:46:49,388-INFO-Transmission accuracy: 0.3333333333333333
+2025-11-16 19:46:49,405-INFO-Data X va Y ga ajratildi
+2025-11-16 19:46:49,556-INFO- train va predict qilindi
+2025-11-16 19:46:49,567-INFO-Fuel_Type accuracy: 0.27
+2025-11-16 19:46:49,579-INFO-Transmission accuracy: 0.345
+2025-11-16 19:46:49,584-INFO-Data X va Y ga ajratildi
+2025-11-16 19:46:51,533-INFO- train va predict qilindi
+2025-11-16 19:46:51,543-INFO-Fuel_Type accuracy: 0.2833333333333333
+2025-11-16 19:46:51,552-INFO-Transmission accuracy: 0.3566666666666667
+2025-11-16 20:29:31,456-INFO-Class initilazed
+2025-11-16 20:29:31,460-INFO-Data X va Y ga ajratildi
+2025-11-16 20:29:31,878-INFO-RandomForest train va predict qilindi
+2025-11-16 20:29:31,886-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 20:29:31,891-INFO-Transmission accuracy: 0.32555555555555554
+2025-11-16 20:29:31,897-INFO-Data X va Y ga ajratildi
+2025-11-16 20:29:31,971-INFO- train va predict qilindi
+2025-11-16 20:29:31,977-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 20:29:31,982-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 20:29:31,984-INFO-Data X va Y ga ajratildi
+2025-11-16 20:29:33,564-INFO- train va predict qilindi
+2025-11-16 20:29:33,574-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 20:29:33,582-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 20:42:32,569-INFO-Class initilazed
+2025-11-16 20:45:00,542-INFO-Class initilazed
+2025-11-16 20:47:00,713-INFO-Class initilazed
+2025-11-16 20:49:02,960-INFO-Class initilazed
+2025-11-16 20:49:02,964-INFO-Data X va Y ga ajratildi
+2025-11-16 20:49:03,406-INFO-RandomForest train va predict qilindi
+2025-11-16 20:49:03,412-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 20:49:03,418-INFO-Transmission accuracy: 0.32555555555555554
+2025-11-16 20:49:03,423-INFO-Data X va Y ga ajratildi
+2025-11-16 20:49:03,494-INFO- train va predict qilindi
+2025-11-16 20:49:03,500-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 20:49:03,505-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 20:49:03,507-INFO-Data X va Y ga ajratildi
+2025-11-16 20:49:05,101-INFO- train va predict qilindi
+2025-11-16 20:49:05,109-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 20:49:05,115-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 20:59:19,391-INFO-Class initilazed
+2025-11-16 20:59:19,394-INFO-Data X va Y ga ajratildi
+2025-11-16 20:59:19,807-INFO-RandomForest train va predict qilindi
+2025-11-16 20:59:19,814-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 20:59:19,820-INFO-Transmission accuracy: 0.32555555555555554
+2025-11-16 20:59:19,825-INFO-Data X va Y ga ajratildi
+2025-11-16 20:59:19,896-INFO- train va predict qilindi
+2025-11-16 20:59:19,903-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 20:59:19,908-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 20:59:19,910-INFO-Data X va Y ga ajratildi
+2025-11-16 20:59:21,645-INFO- train va predict qilindi
+2025-11-16 20:59:21,654-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 20:59:21,663-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 20:59:21,666-INFO-Data X va Y ga ajratildi
+2025-11-16 20:59:21,719-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 20:59:21,730-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 20:59:21,741-INFO-Transmission accuracy: 0.3088888888888889
+2025-11-16 21:14:50,719-INFO-Class initilazed
+2025-11-16 21:14:50,722-INFO-Data X va Y ga ajratildi
+2025-11-16 21:14:51,174-INFO-RandomForest train va predict qilindi
+2025-11-16 21:14:51,184-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 21:14:51,191-INFO-Transmission accuracy: 0.32555555555555554
+2025-11-16 21:14:51,196-INFO-Data X va Y ga ajratildi
+2025-11-16 21:14:51,268-INFO- train va predict qilindi
+2025-11-16 21:14:51,274-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 21:14:51,280-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 21:14:51,282-INFO-Data X va Y ga ajratildi
+2025-11-16 21:14:52,871-INFO- train va predict qilindi
+2025-11-16 21:14:52,878-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 21:14:52,883-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 21:14:52,886-INFO-Data X va Y ga ajratildi
+2025-11-16 21:14:52,924-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 21:14:52,931-INFO-Fuel_Type accuracy: 0.27555555555555555
+2025-11-16 21:14:52,937-INFO-Transmission accuracy: 0.3088888888888889
+2025-11-16 21:14:52,939-INFO-Data X va Y ga ajratildi
+2025-11-16 21:14:55,648-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 21:14:55,662-INFO-Fuel_Type accuracy: 0.2688888888888889
+2025-11-16 21:14:55,674-INFO-Transmission accuracy: 0.31555555555555553
+2025-11-16 21:16:50,677-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-16 21:19:49,324-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-16 21:28:04,330-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:19,677-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:31,176-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:32,899-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:34,466-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:35,993-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:55,709-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:55,712-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:30:56,713-INFO-Class initilazed
+2025-11-16 21:30:56,727-INFO-Data X va Y ga ajratildi
+2025-11-16 21:30:57,681-INFO-RandomForest train va predict qilindi
+2025-11-16 21:30:57,690-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 21:30:57,698-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 21:30:57,707-INFO-Data X va Y ga ajratildi
+2025-11-16 21:30:57,772-INFO- train va predict qilindi
+2025-11-16 21:30:57,781-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 21:30:57,789-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 21:30:57,792-INFO-Data X va Y ga ajratildi
+2025-11-16 21:30:59,206-INFO- train va predict qilindi
+2025-11-16 21:30:59,212-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 21:30:59,220-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 21:30:59,222-INFO-Data X va Y ga ajratildi
+2025-11-16 21:30:59,261-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 21:30:59,268-INFO-Fuel_Type accuracy: 0.2833333333333333
+2025-11-16 21:30:59,275-INFO-Transmission accuracy: 0.3188888888888889
+2025-11-16 21:30:59,277-INFO-Data X va Y ga ajratildi
+2025-11-16 21:30:59,807-INFO-XGboost bilan train va predict qilindi
+2025-11-16 21:30:59,815-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 21:30:59,822-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 21:37:30,327-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:37:31,359-INFO-Class initilazed
+2025-11-16 21:37:31,362-INFO-Data X va Y ga ajratildi
+2025-11-16 21:37:32,304-INFO-RandomForest train va predict qilindi
+2025-11-16 21:37:32,311-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 21:37:32,318-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 21:37:32,324-INFO-Data X va Y ga ajratildi
+2025-11-16 21:37:32,391-INFO- train va predict qilindi
+2025-11-16 21:37:32,398-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 21:37:32,409-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 21:37:32,412-INFO-Data X va Y ga ajratildi
+2025-11-16 21:37:33,708-INFO- train va predict qilindi
+2025-11-16 21:37:33,716-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 21:37:33,723-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 21:37:33,726-INFO-Data X va Y ga ajratildi
+2025-11-16 21:37:33,767-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 21:37:33,776-INFO-Fuel_Type accuracy: 0.2777777777777778
+2025-11-16 21:37:33,785-INFO-Transmission accuracy: 0.33
+2025-11-16 21:37:33,788-INFO-Data X va Y ga ajratildi
+2025-11-16 21:37:34,342-INFO-XGboost bilan train va predict qilindi
+2025-11-16 21:37:34,351-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 21:37:34,358-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 21:56:56,892-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:57:09,053-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:59:15,626-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:59:26,686-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 21:59:27,724-INFO-Class initilazed
+2025-11-16 21:59:27,726-INFO-Data X va Y ga ajratildi
+2025-11-16 21:59:28,685-INFO-RandomForest train va predict qilindi
+2025-11-16 21:59:28,693-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 21:59:28,699-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:13:53,452-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:14:46,570-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:14:47,639-INFO-Class initilazed
+2025-11-16 22:14:47,642-INFO-Data X va Y ga ajratildi
+2025-11-16 22:14:48,641-INFO-RandomForest train va predict qilindi
+2025-11-16 22:14:48,647-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:14:48,656-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:14:48,667-INFO-Data X va Y ga ajratildi
+2025-11-16 22:14:48,709-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:14:48,718-INFO-Fuel_Type accuracy: 0.2877777777777778
+2025-11-16 22:14:48,728-INFO-Transmission accuracy: 0.32222222222222224
+2025-11-16 22:14:48,732-INFO-Data X va Y ga ajratildi
+2025-11-16 22:14:49,292-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:14:49,300-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:14:49,307-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:14:49,314-INFO-Data X va Y ga ajratildi
+2025-11-16 22:14:49,373-INFO- train va predict qilindi
+2025-11-16 22:14:49,380-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:14:49,386-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:14:49,389-INFO-Data X va Y ga ajratildi
+2025-11-16 22:14:50,733-INFO- train va predict qilindi
+2025-11-16 22:14:50,739-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:14:50,748-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:15:49,037-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:15:53,645-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:15:54,684-INFO-Class initilazed
+2025-11-16 22:15:54,687-INFO-Data X va Y ga ajratildi
+2025-11-16 22:15:55,628-INFO-RandomForest train va predict qilindi
+2025-11-16 22:15:55,636-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:15:55,644-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:15:55,652-INFO-Data X va Y ga ajratildi
+2025-11-16 22:15:55,692-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:15:55,699-INFO-Fuel_Type accuracy: 0.2822222222222222
+2025-11-16 22:15:55,706-INFO-Transmission accuracy: 0.3188888888888889
+2025-11-16 22:15:55,709-INFO-Data X va Y ga ajratildi
+2025-11-16 22:15:56,406-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:15:56,414-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:15:56,425-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:15:56,432-INFO-Data X va Y ga ajratildi
+2025-11-16 22:15:56,507-INFO- train va predict qilindi
+2025-11-16 22:15:56,513-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:15:56,521-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:15:56,524-INFO-Data X va Y ga ajratildi
+2025-11-16 22:15:57,800-INFO- train va predict qilindi
+2025-11-16 22:15:57,806-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:15:57,812-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:17:15,707-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:17:20,223-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:17:21,201-INFO-Class initilazed
+2025-11-16 22:17:21,204-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:22,108-INFO-RandomForest train va predict qilindi
+2025-11-16 22:17:22,115-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:17:22,122-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:17:22,129-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:22,170-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:17:22,176-INFO-Fuel_Type accuracy: 0.2788888888888889
+2025-11-16 22:17:22,183-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:17:22,185-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:22,707-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:17:22,715-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:17:22,723-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:17:22,728-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:22,790-INFO- train va predict qilindi
+2025-11-16 22:17:22,796-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:17:22,803-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:17:22,805-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:24,077-INFO- train va predict qilindi
+2025-11-16 22:17:24,084-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:17:24,091-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:17:38,911-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:17:39,999-INFO-Class initilazed
+2025-11-16 22:17:40,001-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:40,943-INFO-RandomForest train va predict qilindi
+2025-11-16 22:17:40,950-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:17:40,956-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:17:40,965-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:41,004-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:17:41,010-INFO-Fuel_Type accuracy: 0.2822222222222222
+2025-11-16 22:17:41,017-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:17:41,019-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:41,565-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:17:41,573-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:17:41,581-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:17:41,587-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:41,680-INFO- train va predict qilindi
+2025-11-16 22:17:41,688-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:17:41,695-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:17:41,698-INFO-Data X va Y ga ajratildi
+2025-11-16 22:17:43,022-INFO- train va predict qilindi
+2025-11-16 22:17:43,029-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:17:43,036-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:17:59,658-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:18:04,276-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:18:05,409-INFO-Class initilazed
+2025-11-16 22:18:05,411-INFO-Data X va Y ga ajratildi
+2025-11-16 22:18:06,498-INFO-RandomForest train va predict qilindi
+2025-11-16 22:18:06,505-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:18:06,512-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:18:06,518-INFO-Data X va Y ga ajratildi
+2025-11-16 22:18:06,558-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:18:06,567-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:18:06,575-INFO-Transmission accuracy: 0.3244444444444444
+2025-11-16 22:18:06,578-INFO-Data X va Y ga ajratildi
+2025-11-16 22:18:07,146-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:18:07,157-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:18:07,169-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:18:07,176-INFO-Data X va Y ga ajratildi
+2025-11-16 22:18:07,277-INFO- train va predict qilindi
+2025-11-16 22:18:07,286-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:18:07,295-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:18:07,299-INFO-Data X va Y ga ajratildi
+2025-11-16 22:18:08,774-INFO- train va predict qilindi
+2025-11-16 22:18:08,780-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:18:08,786-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:19:18,855-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:19:35,386-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:19:36,232-INFO-Class initilazed
+2025-11-16 22:19:36,235-INFO-Data X va Y ga ajratildi
+2025-11-16 22:19:37,098-INFO-RandomForest train va predict qilindi
+2025-11-16 22:19:37,105-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:19:37,112-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:19:37,121-INFO-Data X va Y ga ajratildi
+2025-11-16 22:19:37,202-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:19:37,209-INFO-Fuel_Type accuracy: 0.27111111111111114
+2025-11-16 22:19:37,222-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:19:37,225-INFO-Data X va Y ga ajratildi
+2025-11-16 22:19:37,718-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:19:37,726-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:19:37,733-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:19:37,738-INFO-Data X va Y ga ajratildi
+2025-11-16 22:19:37,797-INFO- train va predict qilindi
+2025-11-16 22:19:37,802-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:19:37,809-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:19:37,811-INFO-Data X va Y ga ajratildi
+2025-11-16 22:19:39,183-INFO- train va predict qilindi
+2025-11-16 22:19:39,190-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:19:39,197-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:27:32,295-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:27:59,550-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:28:00,529-INFO-Class initilazed
+2025-11-16 22:28:00,531-INFO-Data X va Y ga ajratildi
+2025-11-16 22:28:01,478-INFO-RandomForest train va predict qilindi
+2025-11-16 22:28:01,486-INFO-Fuel_Type accuracy: 0.28888888888888886
+2025-11-16 22:28:01,494-INFO-Transmission accuracy: 0.3233333333333333
+2025-11-16 22:28:01,504-INFO-Data X va Y ga ajratildi
+2025-11-16 22:28:01,547-INFO-Decision Tree bilan train va predict qilindi
+2025-11-16 22:28:01,553-INFO-Fuel_Type accuracy: 0.2811111111111111
+2025-11-16 22:28:01,559-INFO-Transmission accuracy: 0.33111111111111113
+2025-11-16 22:28:01,562-INFO-Data X va Y ga ajratildi
+2025-11-16 22:28:02,045-INFO-XGboost bilan train va predict qilindi
+2025-11-16 22:28:02,053-INFO-Fuel_Type accuracy: 0.2733333333333333
+2025-11-16 22:28:02,060-INFO-Transmission accuracy: 0.3211111111111111
+2025-11-16 22:28:02,068-INFO-Data X va Y ga ajratildi
+2025-11-16 22:28:02,131-INFO- train va predict qilindi
+2025-11-16 22:28:02,137-INFO-Fuel_Type accuracy: 0.26
+2025-11-16 22:28:02,143-INFO-Transmission accuracy: 0.37444444444444447
+2025-11-16 22:28:02,146-INFO-Data X va Y ga ajratildi
+2025-11-16 22:28:03,407-INFO- train va predict qilindi
+2025-11-16 22:28:03,415-INFO-Fuel_Type accuracy: 0.2911111111111111
+2025-11-16 22:28:03,422-INFO-Transmission accuracy: 0.35333333333333333
+2025-11-16 22:38:23,204-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:38:30,504-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:38:31,561-INFO-Class initilazed
+2025-11-16 22:38:31,564-INFO-Data X va Y ga ajratildi
+2025-11-16 22:41:27,807-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:42:13,975-INFO-training logging boshlandi bu yrda C:/Users/User/desktop/AI_Projects/Project_06/Log\training.log
+2025-11-16 22:42:15,063-INFO-Class initilazed
+2025-11-16 22:42:15,066-INFO-Data X va Y ga ajratildi
+2025-11-16 22:42:16,956-INFO-Hard votin train va predict qilindi
+2025-11-16 22:42:16,963-INFO-Fuel_Type accuracy: 0.2866666666666667
+2025-11-16 22:42:16,971-INFO-Transmission accuracy: 0.3566666666666667
+2025-11-16 22:42:16,974-INFO-Data X va Y ga ajratildi
+2025-11-16 22:42:18,825-INFO-Soft Voting train va predict qilindi
+2025-11-16 22:42:18,832-INFO-Fuel_Type accuracy: 0.27444444444444444
+2025-11-16 22:42:18,839-INFO-Transmission accuracy: 0.32
+2025-11-17 17:44:35,943-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-17 18:51:35,216-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-17 21:47:19,816-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-17 21:47:30,337-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log
+2025-11-20 14:48:50,638-INFO-training logging boshlandi bu yrda C:\Users\User\desktop\AI_Projects\Project_06\Log\training.log

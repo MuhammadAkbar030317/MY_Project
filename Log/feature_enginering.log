@@ -1,0 +1,384 @@
+2025-11-13 22:51:32,773-INFO-Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-11-13 22:51:32,773-INFO-NumExpr defaulting to 8 threads.
+2025-11-13 22:51:54,120-INFO-Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-11-13 22:51:54,120-INFO-NumExpr defaulting to 8 threads.
+2025-11-13 23:00:19,501-ERROR-Kutubxonalarda xatolik bor
+2025-11-13 23:29:27,355-ERROR-Kutubxonalarda xatolik bor
+2025-11-13 23:34:34,601-INFO-Initialized
+2025-11-13 23:35:40,148-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-13 23:38:09,010-ERROR-Xatolik ro'y berdi
+2025-11-13 23:38:09,057-INFO-File saqlandi
+2025-11-13 23:47:22,271-INFO-Initialized
+2025-11-13 23:47:22,282-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-13 23:47:22,282-ERROR-Xatolik ro'y berdi: could not convert string to float: 'Manual'
+2025-11-13 23:47:22,317-INFO-File saqlandi
+2025-11-13 23:47:22,329-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-13 23:47:22,358-INFO-File saqlandi
+2025-11-13 23:47:22,363-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-13 23:47:22,393-INFO-File saqlandi
+2025-11-14 11:12:51,287-INFO-Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-11-14 11:12:51,287-INFO-NumExpr defaulting to 8 threads.
+2025-11-14 11:14:09,504-INFO-Initialized
+2025-11-14 11:14:14,340-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 11:14:21,218-ERROR-Xatolik ro'y berdi
+2025-11-14 11:14:21,263-INFO-File saqlandi
+2025-11-14 11:17:59,259-INFO-Initialized
+2025-11-14 11:17:59,277-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 11:17:59,277-ERROR-Xatolik ro'y berdi: could not convert string to float: 'Manual'
+2025-11-14 11:17:59,306-INFO-File saqlandi
+2025-11-14 11:17:59,322-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:17:59,345-INFO-File saqlandi
+2025-11-14 11:17:59,349-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:17:59,373-INFO-File saqlandi
+2025-11-14 11:20:59,338-INFO-Initialized
+2025-11-14 11:20:59,348-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 11:20:59,348-ERROR-Xatolik ro'y berdi: could not convert string to float: 'Manual'
+2025-11-14 11:20:59,375-INFO-File saqlandi
+2025-11-14 11:20:59,379-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:20:59,404-INFO-File saqlandi
+2025-11-14 11:20:59,407-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:20:59,433-INFO-File saqlandi
+2025-11-14 11:25:35,166-INFO-Initialized
+2025-11-14 11:25:35,175-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 11:25:35,175-ERROR-Xatolik ro'y berdi: could not convert string to float: 'Manual'
+2025-11-14 11:25:35,210-INFO-File saqlandi
+2025-11-14 11:25:35,214-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:25:35,241-INFO-File saqlandi
+2025-11-14 11:25:35,245-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:25:35,276-INFO-File saqlandi
+2025-11-14 11:27:12,103-INFO-Initialized
+2025-11-14 11:27:12,112-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 11:27:12,112-ERROR-Xatolik ro'y berdi: could not convert string to float: 'Manual'
+2025-11-14 11:27:12,141-INFO-File saqlandi
+2025-11-14 11:27:12,149-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:27:12,180-INFO-File saqlandi
+2025-11-14 11:27:12,184-ERROR-Xatolik yuz berdi: could not convert string to float: 'Good'
+2025-11-14 11:27:12,211-INFO-File saqlandi
+2025-11-14 11:28:32,578-INFO-Initialized
+2025-11-14 11:28:32,586-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 11:28:32,587-ERROR-Xatolik ro'y berdi: could not convert string to float: 'Manual'
+2025-11-14 20:35:43,112-INFO-Initialized
+2025-11-14 20:35:43,126-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:35:43,130-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:35:43,161-INFO-File saqlandi
+2025-11-14 20:45:42,348-INFO-Initialized
+2025-11-14 20:45:42,357-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:45:42,361-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:46:17,938-INFO-Initialized
+2025-11-14 20:46:17,948-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:46:17,969-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model
+0                0   0.000000  0.977778  0.121687
+1                1   0.333333  0.066667  0.937349
+2                1   1.000000  0.688889  0.734940
+3                1   0.666667  0.888889  0.396386
+4                0   0.333333  0.333333  0.250602
+...            ...        ...       ...       ...
+2994             0   1.000000  0.333333  0.179518
+2995             0   0.000000  0.644444  0.402410
+2996             1   0.666667  0.266667  0.553012
+2997             1   0.000000  0.377778  0.845783
+2998             2   1.000000  0.333333  0.175904
+
+[2999 rows x 4 columns]
+2025-11-14 20:46:17,969-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:47:55,224-INFO-Initialized
+2025-11-14 20:47:55,233-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:47:55,244-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model
+0                0   0.000000  0.977778  0.121687
+1                1   0.333333  0.066667  0.937349
+2                1   1.000000  0.688889  0.734940
+3                1   0.666667  0.888889  0.396386
+4                0   0.333333  0.333333  0.250602
+...            ...        ...       ...       ...
+2994             0   1.000000  0.333333  0.179518
+2995             0   0.000000  0.644444  0.402410
+2996             1   0.666667  0.266667  0.553012
+2997             1   0.000000  0.377778  0.845783
+2998             2   1.000000  0.333333  0.175904
+
+[2999 rows x 4 columns]
+2025-11-14 20:47:55,244-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:49:14,754-INFO-Initialized
+2025-11-14 20:49:14,763-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:49:14,777-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model
+0                0   0.000000  0.977778  0.121687
+1                1   0.333333  0.066667  0.937349
+2                1   1.000000  0.688889  0.734940
+3                1   0.666667  0.888889  0.396386
+4                0   0.333333  0.333333  0.250602
+...            ...        ...       ...       ...
+2994             0   1.000000  0.333333  0.179518
+2995             0   0.000000  0.644444  0.402410
+2996             1   0.666667  0.266667  0.553012
+2997             1   0.000000  0.377778  0.845783
+2998             2   1.000000  0.333333  0.175904
+
+[2999 rows x 4 columns]
+2025-11-14 20:49:14,778-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:54:39,909-INFO-Initialized
+2025-11-14 20:54:39,919-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:54:39,930-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model
+0                0   0.000000  0.977778  0.121687
+1                1   0.333333  0.066667  0.937349
+2                1   1.000000  0.688889  0.734940
+3                1   0.666667  0.888889  0.396386
+4                0   0.333333  0.333333  0.250602
+...            ...        ...       ...       ...
+2994             0   1.000000  0.333333  0.179518
+2995             0   0.000000  0.644444  0.402410
+2996             1   0.666667  0.266667  0.553012
+2997             1   0.000000  0.377778  0.845783
+2998             2   1.000000  0.333333  0.175904
+
+[2999 rows x 4 columns]
+2025-11-14 20:54:39,931-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:55:10,097-INFO-Initialized
+2025-11-14 20:55:10,106-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:55:10,117-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model
+0                0   0.000000  0.977778  0.121687
+1                1   0.333333  0.066667  0.937349
+2                1   1.000000  0.688889  0.734940
+3                1   0.666667  0.888889  0.396386
+4                0   0.333333  0.333333  0.250602
+...            ...        ...       ...       ...
+2994             0   1.000000  0.333333  0.179518
+2995             0   0.000000  0.644444  0.402410
+2996             1   0.666667  0.266667  0.553012
+2997             1   0.000000  0.377778  0.845783
+2998             2   1.000000  0.333333  0.175904
+
+[2999 rows x 4 columns]
+2025-11-14 20:55:10,118-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:55:10,134-INFO-File saqlandi
+2025-11-14 20:56:09,718-INFO-Initialized
+2025-11-14 20:56:09,730-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 20:56:09,746-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model  Mileage_per_Year   Mileage
+0                0   0.000000  0.977778  0.121687          0.260151  0.216369
+1                1   0.333333  0.066667  0.937349          0.246438  0.204964
+2                1   1.000000  0.688889  0.734940          0.132521  0.331655
+3                1   0.666667  0.888889  0.396386          0.031109  0.131365
+4                0   0.333333  0.333333  0.250602          0.030190  0.050719
+...            ...        ...       ...       ...               ...       ...
+2994             0   1.000000  0.333333  0.179518          0.322043  0.267845
+2995             0   0.000000  0.644444  0.402410          0.008938  0.007434
+2996             1   0.666667  0.266667  0.553012          0.455151  0.378552
+2997             1   0.000000  0.377778  0.845783          0.447529  0.372213
+2998             2   1.000000  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-14 20:56:09,748-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 20:56:09,773-INFO-File saqlandi
+2025-11-14 21:02:43,065-INFO-Initialized
+2025-11-14 21:02:43,075-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:02:43,090-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model  Mileage_per_Year   Mileage
+0                0   0.000000  0.977778  0.121687          0.260151  0.216369
+1                1   0.333333  0.066667  0.937349          0.246438  0.204964
+2                1   1.000000  0.688889  0.734940          0.132521  0.331655
+3                1   0.666667  0.888889  0.396386          0.031109  0.131365
+4                0   0.333333  0.333333  0.250602          0.030190  0.050719
+...            ...        ...       ...       ...               ...       ...
+2994             0   1.000000  0.333333  0.179518          0.322043  0.267845
+2995             0   0.000000  0.644444  0.402410          0.008938  0.007434
+2996             1   0.666667  0.266667  0.553012          0.455151  0.378552
+2997             1   0.000000  0.377778  0.845783          0.447529  0.372213
+2998             2   1.000000  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-14 21:02:43,090-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 21:02:43,118-INFO-File saqlandi
+2025-11-14 21:02:43,128-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:02:43,132-INFO-Log transform qilindi
+2025-11-14 21:02:43,161-INFO-File saqlandi
+2025-11-14 21:02:43,172-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:02:43,208-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-14 21:02:43,234-INFO-File saqlandi
+2025-11-14 21:02:43,242-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:03:16,159-INFO-Initialized
+2025-11-14 21:03:16,168-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:03:16,182-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model  Mileage_per_Year   Mileage
+0                0   0.000000  0.977778  0.121687          0.260151  0.216369
+1                1   0.333333  0.066667  0.937349          0.246438  0.204964
+2                1   1.000000  0.688889  0.734940          0.132521  0.331655
+3                1   0.666667  0.888889  0.396386          0.031109  0.131365
+4                0   0.333333  0.333333  0.250602          0.030190  0.050719
+...            ...        ...       ...       ...               ...       ...
+2994             0   1.000000  0.333333  0.179518          0.322043  0.267845
+2995             0   0.000000  0.644444  0.402410          0.008938  0.007434
+2996             1   0.666667  0.266667  0.553012          0.455151  0.378552
+2997             1   0.000000  0.377778  0.845783          0.447529  0.372213
+2998             2   1.000000  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-14 21:03:16,183-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 21:03:16,205-INFO-File saqlandi
+2025-11-14 21:03:16,217-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:03:16,220-INFO-Log transform qilindi
+2025-11-14 21:03:16,250-INFO-File saqlandi
+2025-11-14 21:03:16,261-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:03:16,293-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-14 21:03:16,320-INFO-File saqlandi
+2025-11-14 21:03:16,328-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:03:16,367-INFO-Jarayon to'g'ri bajarildi
+2025-11-14 21:03:16,393-INFO-File saqlandi
+2025-11-14 21:05:48,143-INFO-Initialized
+2025-11-14 21:05:48,152-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:05:48,165-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Transmission  Fuel_Type     Brand     Model  Mileage_per_Year   Mileage
+0                0   0.000000  0.977778  0.121687          0.260151  0.216369
+1                1   0.333333  0.066667  0.937349          0.246438  0.204964
+2                1   1.000000  0.688889  0.734940          0.132521  0.331655
+3                1   0.666667  0.888889  0.396386          0.031109  0.131365
+4                0   0.333333  0.333333  0.250602          0.030190  0.050719
+...            ...        ...       ...       ...               ...       ...
+2994             0   1.000000  0.333333  0.179518          0.322043  0.267845
+2995             0   0.000000  0.644444  0.402410          0.008938  0.007434
+2996             1   0.666667  0.266667  0.553012          0.455151  0.378552
+2997             1   0.000000  0.377778  0.845783          0.447529  0.372213
+2998             2   1.000000  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-14 21:05:48,167-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-14 21:05:48,189-INFO-File saqlandi
+2025-11-14 21:05:48,201-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:05:48,203-INFO-Log transform qilindi
+2025-11-14 21:05:48,235-INFO-File saqlandi
+2025-11-14 21:05:48,244-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:05:48,299-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-14 21:05:48,324-INFO-File saqlandi
+2025-11-14 21:05:48,332-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-14 21:05:48,364-INFO-Jarayon to'g'ri bajarildi
+2025-11-14 21:05:48,394-INFO-File saqlandi
+2025-11-15 18:10:20,327-INFO-Initialized
+2025-11-15 18:10:20,339-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:10:20,350-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Fuel_Type  Transmission     Brand     Model  Mileage_per_Year   Mileage
+0             1             0  0.977778  0.121687          0.260151  0.216369
+1             3             1  0.066667  0.937349          0.246438  0.204964
+2             2             1  0.688889  0.734940          0.132521  0.331655
+3             0             1  0.888889  0.396386          0.031109  0.131365
+4             3             0  0.333333  0.250602          0.030190  0.050719
+...         ...           ...       ...       ...               ...       ...
+2994          2             0  0.333333  0.179518          0.322043  0.267845
+2995          1             0  0.644444  0.402410          0.008938  0.007434
+2996          0             1  0.266667  0.553012          0.455151  0.378552
+2997          1             1  0.377778  0.845783          0.447529  0.372213
+2998          2             2  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-15 18:10:20,350-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-15 18:10:20,364-INFO-File saqlandi
+2025-11-15 18:10:20,372-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:10:20,375-INFO-Log transform qilindi
+2025-11-15 18:10:20,395-INFO-File saqlandi
+2025-11-15 18:10:20,402-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:10:20,453-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-15 18:10:20,473-INFO-File saqlandi
+2025-11-15 18:10:20,479-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:10:20,506-INFO-Jarayon to'g'ri bajarildi
+2025-11-15 18:10:20,525-INFO-File saqlandi
+2025-11-15 18:47:19,571-INFO-Initialized
+2025-11-15 18:47:19,580-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:47:19,588-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Fuel_Type  Transmission     Brand     Model  Mileage_per_Year   Mileage
+0             1             0  0.977778  0.121687          0.260151  0.216369
+1             3             1  0.066667  0.937349          0.246438  0.204964
+2             2             1  0.688889  0.734940          0.132521  0.331655
+3             0             1  0.888889  0.396386          0.031109  0.131365
+4             3             0  0.333333  0.250602          0.030190  0.050719
+...         ...           ...       ...       ...               ...       ...
+2994          2             0  0.333333  0.179518          0.322043  0.267845
+2995          1             0  0.644444  0.402410          0.008938  0.007434
+2996          0             1  0.266667  0.553012          0.455151  0.378552
+2997          1             1  0.377778  0.845783          0.447529  0.372213
+2998          2             2  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-15 18:47:19,589-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-15 18:47:19,602-INFO-File saqlandi
+2025-11-15 18:47:19,609-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:47:19,611-INFO-Log transform qilindi
+2025-11-15 18:47:19,632-INFO-File saqlandi
+2025-11-15 18:47:19,639-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:47:19,684-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-15 18:47:19,704-INFO-File saqlandi
+2025-11-15 18:47:19,712-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:47:19,740-INFO-Jarayon to'g'ri bajarildi
+2025-11-15 18:47:19,760-INFO-File saqlandi
+2025-11-15 18:55:39,261-INFO-Initialized
+2025-11-15 18:55:39,268-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:55:39,281-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Fuel_Type  Transmission     Brand     Model  Mileage_per_Year   Mileage
+0             1             0  0.977778  0.121687          0.260151  0.216369
+1             3             1  0.066667  0.937349          0.246438  0.204964
+2             2             1  0.688889  0.734940          0.132521  0.331655
+3             0             1  0.888889  0.396386          0.031109  0.131365
+4             3             0  0.333333  0.250602          0.030190  0.050719
+...         ...           ...       ...       ...               ...       ...
+2994          2             0  0.333333  0.179518          0.322043  0.267845
+2995          1             0  0.644444  0.402410          0.008938  0.007434
+2996          0             1  0.266667  0.553012          0.455151  0.378552
+2997          1             1  0.377778  0.845783          0.447529  0.372213
+2998          2             2  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-15 18:55:39,281-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-15 18:55:39,296-INFO-File saqlandi
+2025-11-15 18:55:39,304-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:55:39,306-INFO-Log transform qilindi
+2025-11-15 18:55:39,328-INFO-File saqlandi
+2025-11-15 18:55:39,334-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:55:39,379-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-15 18:55:39,400-INFO-File saqlandi
+2025-11-15 18:55:39,407-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:55:39,431-INFO-Jarayon to'g'ri bajarildi
+2025-11-15 18:55:39,445-INFO-File saqlandi
+2025-11-15 18:57:59,185-INFO-Initialized
+2025-11-15 18:57:59,193-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:57:59,204-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Fuel_Type  Transmission     Brand     Model  Mileage_per_Year   Mileage
+0             1             0  0.977778  0.121687          0.260151  0.216369
+1             3             1  0.066667  0.937349          0.246438  0.204964
+2             2             1  0.688889  0.734940          0.132521  0.331655
+3             0             1  0.888889  0.396386          0.031109  0.131365
+4             3             0  0.333333  0.250602          0.030190  0.050719
+...         ...           ...       ...       ...               ...       ...
+2994          2             0  0.333333  0.179518          0.322043  0.267845
+2995          1             0  0.644444  0.402410          0.008938  0.007434
+2996          0             1  0.266667  0.553012          0.455151  0.378552
+2997          1             1  0.377778  0.845783          0.447529  0.372213
+2998          2             2  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-15 18:57:59,205-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-15 18:57:59,221-INFO-File saqlandi
+2025-11-15 18:57:59,228-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:57:59,230-INFO-Log transform qilindi
+2025-11-15 18:57:59,254-INFO-File saqlandi
+2025-11-15 18:57:59,262-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:57:59,309-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-15 18:57:59,329-INFO-File saqlandi
+2025-11-15 18:57:59,337-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:57:59,364-INFO-Jarayon to'g'ri bajarildi
+2025-11-15 18:57:59,382-INFO-File saqlandi
+2025-11-15 18:58:42,224-INFO-Initialized
+2025-11-15 18:58:42,231-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:58:42,241-INFO-mana bu ustunlar filter methodi yordamida tanlab olindi -->       Fuel_Type  Transmission     Brand     Model  Mileage_per_Year   Mileage
+0             1             0  0.977778  0.121687          0.260151  0.216369
+1             3             1  0.066667  0.937349          0.246438  0.204964
+2             2             1  0.688889  0.734940          0.132521  0.331655
+3             0             1  0.888889  0.396386          0.031109  0.131365
+4             3             0  0.333333  0.250602          0.030190  0.050719
+...         ...           ...       ...       ...               ...       ...
+2994          2             0  0.333333  0.179518          0.322043  0.267845
+2995          1             0  0.644444  0.402410          0.008938  0.007434
+2996          0             1  0.266667  0.553012          0.455151  0.378552
+2997          1             1  0.377778  0.845783          0.447529  0.372213
+2998          2             2  0.333333  0.175904          0.113925  0.094752
+
+[2999 rows x 6 columns]
+2025-11-15 18:58:42,242-INFO-Filter bo'yicha ustunlar saqlab olindi
+2025-11-15 18:58:42,258-INFO-File saqlandi
+2025-11-15 18:58:42,266-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:58:42,267-INFO-Log transform qilindi
+2025-11-15 18:58:42,291-INFO-File saqlandi
+2025-11-15 18:58:42,298-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:58:42,343-INFO-Wrapped methodi bo'yicha ma'lumotlar tugallandi
+2025-11-15 18:58:42,363-INFO-File saqlandi
+2025-11-15 18:58:42,371-INFO-Dataset chaqirildi: C:/Users/User/Desktop/AI_Projects/Project_06/Data/Preprocessed_data/preprocessed.csv
+2025-11-15 18:58:42,396-INFO-Jarayon to'g'ri bajarildi
+2025-11-15 18:58:42,412-INFO-File saqlandi
